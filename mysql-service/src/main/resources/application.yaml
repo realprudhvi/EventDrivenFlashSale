@@ -1,14 +1,12 @@
 spring:
   application:
-    name: order
+    name: mysql-service
   datasource:
     url: jdbc:mysql://localhost:13306/flash_sale?allowPublicKeyRetrieval=true&useSSL=false
     username: sale
     password: demo
   kafka:
     bootstrap-servers: localhost:19092
-    consumer:
-      auto-offset-reset: earliest
   data:
     redis:
       port: 16379

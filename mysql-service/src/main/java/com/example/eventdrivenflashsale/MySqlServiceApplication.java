@@ -6,10 +6,10 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @EnableCaching
 @SpringBootApplication
-public class EventDrivenFlashSaleApplication {
+public class MySqlServiceApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(EventDrivenFlashSaleApplication.class, args);
+        SpringApplication.run(MySqlServiceApplication.class, args);
     }
 
 }

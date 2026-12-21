@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: order-service
+  kafka:
+    bootstrap-servers: localhost:19092
+    consumer:
+      group-id: order-log
+      auto-offset-reset: earliest

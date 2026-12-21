@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: notification-service
+  kafka:
+    bootstrap-servers: localhost:19092
+    consumer:
+      group-id: notifications
+      auto-offset-reset: earliest
