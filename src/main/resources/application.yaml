@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: order
+  datasource:
+    url: jdbc:mysql://localhost:13306/flash_sale?allowPublicKeyRetrieval=true&useSSL=false
+    username: sale
+    password: demo
+  kafka:
+    bootstrap-servers: localhost:19092
+    consumer:
+      auto-offset-reset: earliest
+  data:
+    redis:
+      port: 16379
+  cache:
+    type: redis
+    redis:
+      time-to-live: 5m
